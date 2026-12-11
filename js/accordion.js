@@ -16,7 +16,7 @@ export const FAQ = [
   { title: "Terapia online funciona mesmo?", text: "Sim. A escuta e o vínculo acontecem igualmente pela tela, com a vantagem de você estar no seu espaço e sem deslocamento." },
   { title: "Quanto tempo dura cada sessão?", text: "Em geral 50 minutos, uma vez por semana. A frequência pode ser ajustada conforme o que for melhor para você." },
   { title: "O que eu falar fica entre nós?", text: "Sim. O sigilo é um dever ético da psicologia, previsto no Código de Ética Profissional do Psicólogo." },
-  { title: "Como funcionam valores e horários?", text: "Eu te passo tudo pelo WhatsApp: valores, formas de pagamento e os horários disponíveis." },
+  { title: "Como funcionam valores e horários?", text: "Pelo WhatsApp, a Vau, minha assistente, te mostra os horários disponíveis e já marca. Valores e formas de pagamento eu passo na primeira conversa." },
 ];
 
 /** Renderiza itens e liga abrir/fechar (um aberto por vez).

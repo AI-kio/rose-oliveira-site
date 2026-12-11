@@ -49,6 +49,7 @@ section { padding: 8rem var(--gutter); }
 .reply { padding: 2rem 2.2rem; border-radius: var(--radius); background: var(--beige); text-align: left; }
 .reply p { font-family: var(--serif); font-size: 1.3rem; line-height: 1.45; }
 .reply span { display: block; margin-top: 1rem; font-family: var(--hand); font-size: 1.6rem; color: var(--sage-deep); }
+.reply__cta { display: inline-block; margin-top: 1.2rem; font-size: .95rem; color: var(--sage-deep); text-decoration: underline; text-underline-offset: 4px; }
 
 /* RESPIRAÇÃO */
 .breathe { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 4vw; background: var(--sage); color: #fff; border-radius: var(--radius); margin: 0 var(--gutter); padding: 6rem clamp(24px, 6vw, 96px); }

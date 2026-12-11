@@ -1,6 +1,7 @@
 // © 2026 Kio (kiotechnology.com.br). Todos os direitos reservados. Proibida a cópia ou reutilização sem autorização.
 // "Como você está chegando hoje?" — a pessoa escolhe e recebe uma resposta acolhedora na voz da Rose.
 import { animate } from "./motion-lib.js";
+import { whatsappLink, BOOKING_MESSAGE } from "./whatsapp.js";
 
 const MOOD_REPLIES = {
   ansiosa: "A ansiedade costuma falar alto, né? Respirar fundo agora já ajuda um pouco — e entender o que acelera seus pensamentos ajuda ainda mais.",
@@ -23,6 +24,13 @@ async function pickMood(chip, chips, replyEl) {
   animate(chip, { scale: [1, 0.9, 1.08, 1] }, { duration: 0.5 });
   const old = replyEl.firstElementChild;
   if (old) await animate(old, { opacity: 0, y: -12, filter: "blur(6px)" }, { duration: 0.25 });
-  replyEl.innerHTML = `<div class="reply"><p>${MOOD_REPLIES[chip.dataset.mood]}</p><span>— Rose</span></div>`;
+  replyEl.innerHTML = replyMarkup(MOOD_REPLIES[chip.dataset.mood]);
   animate(replyEl.firstElementChild, { opacity: [0, 1], y: [24, 0], filter: ["blur(8px)", "blur(0px)"] }, { duration: 0.7, ease: [0.16, 1, 0.3, 1] });
+}
+
+// O humor escolhido NÃO vai na mensagem do WhatsApp: é sigilo, quem decide contar é a pessoa.
+function replyMarkup(text) {
+  const link = whatsappLink(BOOKING_MESSAGE);
+  return `<div class="reply"><p>${text}</p><span>— Rose</span>
+    <a class="reply__cta" href="${link}" target="_blank" rel="noopener">Quando quiser, a Vau marca uma conversa →</a></div>`;
 }
