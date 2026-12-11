@@ -10,8 +10,8 @@ const CARE_MODES = {
   ],
   presencial: [
     { title: "Consultório acolhedor", text: "Um ambiente tranquilo, pensado para você se sentir à vontade." },
-    // PROVISÓRIO: endereço da arte de exemplo — trocar pelo real.
-    { title: "Av. Exemplo, 123 — Centro", text: "Fácil de chegar; te mando a localização certinha ao agendar." },
+    // Endereço real do consultório (cadastro de Diadema, 11/12/2026).
+    { title: "Av. Sete de Setembro, 897, sala 05 — Diadema", text: "Fácil de chegar; te mando a localização certinha ao agendar." },
     { title: "Horário marcado", text: "Sem sala de espera cheia: cada sessão tem seu tempo reservado." },
   ],
 };
