@@ -2,10 +2,15 @@
 /* Layout de cada seção. */
 section { padding: 8rem var(--gutter); }
 
+/* SELO DE DEMONSTRAÇÃO: faixa fina acima da nav; a nav desce a altura dela. */
+:root { --demo-bar: 1.9rem; }
+.demo-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 51; height: var(--demo-bar); line-height: var(--demo-bar); text-align: center; text-overflow: ellipsis; padding: 0 var(--gutter); background: var(--sage-deep); color: rgba(246, 243, 238, 0.85); font-size: 0.68rem; letter-spacing: 0.08em; white-space: nowrap; overflow: hidden; }
+.demo-bar a { color: var(--paper); text-decoration: underline; text-underline-offset: 3px; }
+
 /* NAV */
 .nav {
   position: fixed;
-  top: 0;
+  top: var(--demo-bar);
   left: 0;
   right: 0;
   z-index: 50;
@@ -129,6 +134,7 @@ section { padding: 8rem var(--gutter); }
 
 /* RESPONSIVO */
 @media (max-width: 960px) {
+  .demo-bar__more { display: none; }
   section { padding: 6rem var(--gutter); }
   .nav__links { display: none; }
   .nav .btn { padding: 0.7rem 1rem; font-size: 0.68rem; }
