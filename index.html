@@ -1,0 +1,189 @@
+<!doctype html>
+<!-- © 2026 Kio (kiotechnology.com.br). Todos os direitos reservados. Proibida a cópia ou reutilização sem autorização. -->
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rose Oliveira · Psicóloga</title>
+  <meta name="description" content="Rose Oliveira, psicóloga. Atendimento psicológico online e presencial — um espaço seguro para você ser quem é, no seu tempo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Caveat:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="is-loading">
+  <!-- Logo em traço (rosa + perfil) — desenhado no loader e no hero; a nav usa o <symbol>. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="logo-mark" viewBox="0 0 200 220"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" data-logo-paths></g></symbol>
+  </svg>
+
+  <div class="loader" id="loader">
+    <div class="loader__logo" data-logo="loader"></div>
+    <p class="loader__name">Rose Oliveira</p>
+  </div>
+
+  <div class="aura" id="aura" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#inicio">
+      <svg class="nav__mark" aria-hidden="true"><use href="#logo-mark" /></svg>
+      <span>Rose Oliveira<small>Psicóloga</small></span>
+    </a>
+    <nav class="nav__links">
+      <a href="#chegada">Como você está?</a>
+      <a href="#sobre">Sobre mim</a>
+      <a href="#temas">Temas</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn--sage" href="#contato" data-magnetic>Agendar conversa</a>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="blob blob--sage" data-blob></div>
+      <div class="blob blob--sand" data-blob></div>
+      <div class="hero__text">
+        <p class="eyebrow" data-hero-fade>Psicóloga · Online &amp; presencial</p>
+        <h1 class="hero__title" id="hero-title">Cuidar da mente é um ato de <em>coragem</em>.</h1>
+        <p class="hero__lead" data-hero-fade>Um espaço seguro para você falar do que sente, no seu tempo — sem julgamentos e sem pressa.</p>
+        <div class="hero__ctas" data-hero-fade>
+          <a class="btn btn--sage btn--lg" href="#contato" data-magnetic>Quero dar o primeiro passo</a>
+          <a class="btn btn--text" href="#respire">Antes, respire comigo <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero__art" id="hero-art">
+        <div class="hero__disc"></div>
+        <div class="hero__logo" data-logo="hero"></div>
+        <p class="hero__hand" data-hero-fade>sua história importa ♡</p>
+      </div>
+    </section>
+
+    <!-- CHECK-IN -->
+    <section class="checkin" id="chegada">
+      <p class="eyebrow" data-reveal>Antes de tudo</p>
+      <h2 data-reveal>Como você está chegando <em>hoje?</em></h2>
+      <div class="checkin__chips" id="checkin-chips" data-reveal>
+        <button class="chip" data-mood="ansiosa">Ansiosa(o)</button>
+        <button class="chip" data-mood="cansada">Cansada(o)</button>
+        <button class="chip" data-mood="confusa">Confusa(o)</button>
+        <button class="chip" data-mood="triste">Triste</button>
+        <button class="chip" data-mood="curiosa">Curiosa(o)</button>
+        <button class="chip" data-mood="bem">Bem, quero me conhecer</button>
+      </div>
+      <div class="checkin__reply" id="checkin-reply" aria-live="polite"></div>
+    </section>
+
+    <!-- RESPIRAÇÃO -->
+    <section class="breathe" id="respire">
+      <div class="breathe__copy">
+        <p class="eyebrow" data-reveal>Um minuto para você</p>
+        <h2 data-reveal>Respire <em>comigo</em></h2>
+        <p data-reveal>Toque no círculo e acompanhe o ritmo: inspire em 4, segure em 4, solte em 6. Três ciclos já fazem diferença.</p>
+      </div>
+      <button class="breathe__orb" id="breathe-orb" aria-label="Começar exercício de respiração">
+        <span class="breathe__ring"></span>
+        <span class="breathe__ring breathe__ring--2"></span>
+        <span class="breathe__core"><span class="breathe__bubble"></span><span class="breathe__text"><span id="breathe-label">Toque para começar</span><small id="breathe-count"></small></span></span>
+      </button>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="about" id="sobre">
+      <div class="about__photo-area">
+        <figure class="polaroid" id="polaroid" title="Pode arrastar">
+          <img src="assets/rose.webp" alt="Rose Oliveira, psicóloga, em seu consultório" draggable="false" />
+          <figcaption>oi, eu sou a Rose 🌿</figcaption>
+        </figure>
+        <p class="about__hint">psiu, pode me arrastar</p>
+      </div>
+      <div class="about__text">
+        <p class="eyebrow" data-reveal>Sobre mim</p>
+        <h2 data-reveal>Escuta de verdade,<br /><em>sem roteiro pronto</em></h2>
+        <p data-reveal>Sou psicóloga e acredito que cada pessoa chega com uma história única — por isso não existe fórmula. Meu trabalho é caminhar ao seu lado para entender o que você sente, de onde isso vem e o que você quer construir daqui para frente.</p>
+        <p data-reveal>No consultório ou pela tela, o que eu ofereço é o mesmo: presença, ética e um espaço onde você não precisa fingir que está tudo bem.</p>
+        <ul class="about__values" data-reveal>
+          <li>Sigilo absoluto</li><li>Acolhimento</li><li>Respeito ao seu tempo</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TEMAS -->
+    <section class="topics" id="temas">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Como posso te ajudar</p>
+        <h2 data-reveal>Temas que <em>chegam até mim</em></h2>
+      </div>
+      <div class="topics__grid" id="topics"></div>
+    </section>
+
+    <!-- FRASE -->
+    <section class="phrase" id="frase">
+      <div class="phrase__art" id="phrase-art" aria-hidden="true"></div>
+      <p class="phrase__text" id="phrase-text">Você não precisa estar no fundo do poço para pedir ajuda. Às vezes, só precisa de alguém para conversar.</p>
+    </section>
+
+    <!-- ATENDIMENTO -->
+    <section class="care" id="atendimento">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Atendimento</p>
+        <h2 data-reveal>Do jeito que <em>cabe na sua rotina</em></h2>
+      </div>
+      <div class="toggle" id="care-toggle" role="tablist" data-reveal>
+        <span class="toggle__pill" id="care-pill"></span>
+        <button class="toggle__btn is-active" role="tab" data-mode="online" aria-selected="true">Online</button>
+        <button class="toggle__btn" role="tab" data-mode="presencial" aria-selected="false">Presencial</button>
+      </div>
+      <div class="care__panel" id="care-panel"></div>
+      <ol class="care__steps">
+        <li data-reveal><b>1</b><h3>Você me chama</h3><p>Uma mensagem no WhatsApp já basta. Respondo pessoalmente.</p></li>
+        <li data-reveal><b>2</b><h3>Primeira conversa</h3><p>Entendemos juntos o que te trouxe e tiramos suas dúvidas.</p></li>
+        <li data-reveal><b>3</b><h3>Combinamos o ritmo</h3><p>Dia, horário e frequência que funcionam para você.</p></li>
+        <li data-reveal><b>4</b><h3>Começamos</h3><p>Sessões semanais, com espaço para o que for importante.</p></li>
+      </ol>
+    </section>
+
+    <!-- DÚVIDAS -->
+    <section class="faq" id="duvidas">
+      <div class="section-head">
+        <p class="eyebrow" data-reveal>Dúvidas comuns</p>
+        <h2 data-reveal>Pode perguntar, <em>de verdade</em></h2>
+      </div>
+      <div class="faq__list" id="faq"></div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact" id="contato">
+      <div class="contact__logo" data-logo="contact"></div>
+      <h2 data-reveal>Dar o primeiro passo<br /><em>também é cuidado.</em></h2>
+      <p data-reveal>Me mande uma mensagem. Sem compromisso — a gente conversa e vê se faz sentido para você.</p>
+      <!-- PROVISÓRIO: número, endereço, @ e CRP vieram da arte de exemplo; trocar pelos reais. -->
+      <a class="btn btn--cream btn--lg" href="https://wa.me/5599999999999" target="_blank" rel="noopener" data-magnetic data-reveal>Conversar no WhatsApp</a>
+      <ul class="contact__info" data-reveal>
+        <li>WhatsApp (99) 99999-9999</li>
+        <li>Av. Exemplo, 123 — Centro</li>
+        <li><a href="https://www.instagram.com/psi.roseoliveira/" target="_blank" rel="noopener">@psi.roseoliveira</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Rose Oliveira · Psicóloga · CRP 00/00000</span>
+    <span class="footer__cvv">Em sofrimento agora? Ligue <strong>188</strong> (CVV) — gratuito, 24 horas.</span>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+  <!-- Se o Motion não carregar (sem rede/CDN fora), mostra a página estática em vez de travar no loader. -->
+  <script>
+    setTimeout(function () {
+      if (window.__motionBooted) return;
+      document.documentElement.classList.remove("js");
+      document.body.classList.remove("is-loading");
+      var l = document.getElementById("loader"); if (l) l.remove();
+    }, 4000);
+  </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+Copyright (c) 2026 Kio (kiotechnology.com.br). Todos os direitos reservados.
+
+Este repositório contém o site de Rose Oliveira (Psicóloga), desenvolvido pela Kio.
+
+O código-fonte, o design, o layout, as animações e os demais elementos de software
+deste projeto são propriedade exclusiva da Kio e estão protegidos pela Lei de Direitos
+Autorais (Lei nº 9.610/98) e pela Lei de Software (Lei nº 9.609/98).
+
+É proibido, sem autorização prévia e por escrito da Kio:
+  - copiar, reproduzir ou redistribuir este código, no todo ou em parte;
+  - modificar, adaptar ou criar obras derivadas a partir dele;
+  - usar este código, design ou layout em outros sites, produtos ou serviços;
+  - sublicenciar, vender ou disponibilizar este material a terceiros.
+
+O acesso a este repositório não concede nenhuma licença de uso.
+
+O nome, a marca e as informações profissionais pertencem a Rose Oliveira. As imagens
+pertencem aos seus respectivos titulares.
+
+Componente de terceiros: a biblioteca de animação Motion (motion.dev), carregada por CDN,
+é distribuída sob a licença MIT e não está coberta por este aviso.
+
+Pedidos de autorização: kiotechnology.com.br

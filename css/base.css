@@ -1,0 +1,105 @@
+/* © 2026 Kio (kiotechnology.com.br). Todos os direitos reservados. Proibida a cópia ou reutilização sem autorização. */
+/* Tokens, tipografia, botões, aura do cursor e loader — base de todas as seções. */
+:root {
+  --paper: #f6f3ee;
+  --beige: #ebe4d9;
+  --sand: #cfc2b1;
+  --sage: #7e9a8b;
+  --sage-deep: #5d7869;
+  --gold: #c2a574;
+  --ink: #393a36;
+  --ink-soft: #6b6a63;
+  --line: rgba(57, 58, 54, 0.12);
+  --sans: "Montserrat", system-ui, sans-serif;
+  --serif: "Fraunces", Georgia, serif;
+  --hand: "Caveat", cursive;
+  --gutter: clamp(16px, 5vw, 80px);
+  --radius: 32px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-weight: 300;
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+body.is-loading { overflow: hidden; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+em { font-style: italic; color: var(--sage-deep); }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 300; line-height: 1.05; letter-spacing: -0.015em; }
+h2 { font-size: clamp(2.3rem, 5vw, 4.2rem); margin-bottom: 1.4rem; }
+h3 { font-size: 1.35rem; font-weight: 400; }
+.eyebrow {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--sage-deep);
+  margin-bottom: 1.2rem;
+}
+.section-head { margin-bottom: 3rem; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1.5rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  will-change: transform;
+}
+.btn--sage { background: var(--sage); color: #fff; }
+.btn--cream { background: var(--paper); color: var(--sage-deep); }
+.btn--text { color: var(--ink-soft); }
+.btn--lg { padding: 1.15rem 2rem; font-size: 0.82rem; }
+
+/* Aura: luz suave verde que segue o cursor (só em mouse) */
+.aura {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 420px;
+  height: 420px;
+  margin: -210px 0 0 -210px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(126, 154, 139, 0.22), transparent 65%);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+}
+@media (hover: none), (pointer: coarse) { .aura { display: none; } }
+main, .nav, .footer { position: relative; z-index: 1; }
+
+/* Loader */
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: var(--paper);
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 1.4rem;
+}
+.loader__logo { width: 140px; color: var(--gold); }
+.loader__name { font-size: 0.85rem; letter-spacing: 0.35em; text-transform: uppercase; opacity: 0; }
+
+/* Traço do logo: o estado "apagado" fica em atributos do SVG (ver js/logo.js) */
+.logo-svg { width: 100%; height: auto; overflow: visible; }
+
+.js [data-reveal], .js [data-hero-fade] { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js [data-reveal], .js [data-hero-fade] { opacity: 1; }
+}
